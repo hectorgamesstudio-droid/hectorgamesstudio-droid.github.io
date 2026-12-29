@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>HtGameStudio — Mobil oyunlar</title>
-<meta name="description" content="HtGameStudio bağımsız mobil oyun stüdyosu. Oyunlarımız: Cüce Madenciler ve Patates Dükkânı.">
+<meta name="description" content="HtGameStudio bağımsız mobil oyun stüdyosu. Oyunlarımız: Jeweljong, Cüce Madenciler ve Patates Dükkânı.">
 <link rel="icon" href="img/favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -63,6 +63,18 @@
   footer{background:#21162d;color:#bfb0d6;padding:26px 0;font-size:15px}
   footer .kap{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
   footer a{color:#e3d6ff}
+  .jewel{background:radial-gradient(900px 420px at 85% 0%,rgba(214,170,80,.25) 0%,transparent 60%),linear-gradient(180deg,#0f3b2e 0%,#071c15 100%);color:#efe6cf}
+  .jewel h2{color:#f0d48a;margin:0}
+  .jewel .alt{color:#ddd2b6}
+  .jewel .etiket{background:#f0d48a;color:#0b2a20}
+  .jewel .bas{display:flex;align-items:center;gap:18px;margin:14px 0 12px}
+  .jewel .bas img{width:88px;height:88px;border-radius:22px;box-shadow:0 0 0 2px #d6aa50,0 8px 22px rgba(0,0,0,.45)}
+  .jewel .kart{background:rgba(255,255,255,.06);border:1px solid rgba(214,170,80,.5);box-shadow:none}
+  .jewel .kart h3{color:#f0d48a}
+  .jewel .kart p{color:#e7ddc6}
+  .jewel .kart .sym{background:linear-gradient(145deg,#f0d48a,#b98a36);color:#0b2a20}
+  .jewel .ozet{margin:26px 0 0;color:#f0d48a;font-weight:700;font-size:18px}
+  .jewel .yakinda{opacity:1;color:#efe6cf;margin-top:8px}
   [data-en]{display:none}
   html[lang=en] [data-tr]{display:none}
   html[lang=en] [data-en]{display:revert}
@@ -82,6 +94,7 @@
   <div class="kap ust">
     <a class="logo" href="#"><div class="rozet">Ht</div><span>Ht<b>Game</b>Studio</span></a>
     <nav>
+      <a class="gizle" href="#jeweljong">Jeweljong</a>
       <a class="gizle" href="#oyun">Cüce Madenciler</a>
       <a class="gizle" href="#patates">Patates Dükkânı</a>
       <a class="gizle" href="#iletisim"><span data-tr>İletişim</span><span data-en>Contact</span></a>
@@ -104,6 +117,31 @@
     <div class="telefon"><img src="img/oyun.jpg" alt="Cüce Madenciler oyun ekranı"></div>
   </div>
 </div>
+
+<section class="jewel" id="jeweljong">
+  <div class="kap">
+    <span class="etiket"><span data-tr>Yeni oyunumuz</span><span data-en>Our new game</span></span>
+    <div class="bas"><img src="data:image/webp;base64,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" alt="Jeweljong" width="88" height="88"><h2>Jeweljong</h2></div>
+    <p class="alt" data-tr>Lüks bir kuyumcu dükkânında geçen, mahjong tarzı bir taş eşleştirme bulmacası. Mücevherleri ikişer ikişer eşleştirip tahtayı temizle; kazandığın malzemelerle kendi atölyende takı üret ve müşterilerinin siparişlerini teslim et.</p>
+    <p class="alt" data-en>A mahjong-style tile matching puzzle set in a luxury jewelry store. Match jewels in pairs to clear the board, then use what you earn to craft jewelry in your own workshop and deliver your customers' orders.</p>
+    <div class="ozellikler">
+      <div class="kart"><div class="sym">◆</div>
+        <h3 data-tr>İkili eşleştirme, dört gözlü tepsi</h3><h3 data-en>Pair matching, four-slot tray</h3>
+        <p data-tr>Serbest taşlara dokun, aynı iki taşı eşleştir. Tepsinde yalnızca dört yer var; her hamleni düşünerek yap.</p>
+        <p data-en>Tap free tiles and match two of a kind. Your tray has only four slots, so plan every move.</p></div>
+      <div class="kart"><div class="sym">⚒</div>
+        <h3 data-tr>Kuyumcu atölyesi</h3><h3 data-en>Jewelry workshop</h3>
+        <p data-tr>Siparişler döküm, tezgâh, mıhlama ve polisajdan geçer. İstasyonlarını geliştir, daha hızlı üret.</p>
+        <p data-en>Orders move through casting, bench work, stone setting and polishing. Upgrade your stations to work faster.</p></div>
+      <div class="kart"><div class="sym">★</div>
+        <h3 data-tr>Günlük görevler ve koleksiyon</h3><h3 data-en>Daily challenges and collection</h3>
+        <p data-tr>Her gün zorlu yeni görevler, güçlendirme ödülleri ve tamamlanmayı bekleyen bir koleksiyon albümü.</p>
+        <p data-en>Tough new challenges every day, power-up rewards and a collection album waiting to be completed.</p></div>
+    </div>
+    <p class="ozet"><span data-tr>100'den fazla taş · Sınırsız bölüm · İnternetsiz oynanır · Türkçe ve İngilizce</span><span data-en>100+ tiles · Endless levels · Plays offline · English and Turkish</span></p>
+    <div class="yakinda"><span data-tr>Yakında Google Play'de</span><span data-en>Coming soon to Google Play</span></div>
+  </div>
+</section>
 
 <section id="oyun">
   <div class="kap">
@@ -172,8 +210,8 @@
     <img src="img/ikon.png" alt="HtGameStudio">
     <div>
       <h2 data-tr>HtGameStudio hakkında</h2><h2 data-en>About HtGameStudio</h2>
-      <p class="alt" style="margin-bottom:0" data-tr>HtGameStudio, sıcak ve herkesin keyifle oynayabileceği mobil oyunlar yapan bağımsız bir oyun stüdyosudur. Cüce Madenciler ve Patates Dükkânı ile tanışmanızı çok isteriz.</p>
-      <p class="alt" style="margin-bottom:0" data-en>HtGameStudio is an independent studio making warm, cozy mobile games for everyone. We'd love for you to meet our games, Cüce Madenciler (Dwarf Miners) and Patates Dükkânı (Potato Shop).</p>
+      <p class="alt" style="margin-bottom:0" data-tr>HtGameStudio, sıcak ve herkesin keyifle oynayabileceği mobil oyunlar yapan bağımsız bir oyun stüdyosudur. Jeweljong, Cüce Madenciler ve Patates Dükkânı ile tanışmanızı çok isteriz.</p>
+      <p class="alt" style="margin-bottom:0" data-en>HtGameStudio is an independent studio making warm, cozy mobile games for everyone. We'd love for you to meet our games: Jeweljong, Cüce Madenciler (Dwarf Miners) and Patates Dükkânı (Potato Shop).</p>
     </div>
   </div>
 </section>
